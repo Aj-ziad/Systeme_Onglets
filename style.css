@@ -1,0 +1,55 @@
+body {
+    background-color: black;
+
+}
+header{
+    display: flex;
+    /* flex-direction: row; */
+    gap: 5px;
+   
+    
+}
+header h1 {
+    color: #f3e248;
+    font-weight:bold ;
+    font-family: sans-serif;
+}
+header p {
+    color: wheat;
+    font-family: sans-serif;
+    font-weight: bold;
+}
+img{    
+    padding: 20px;
+    width: 15%;
+    height: 20%;
+}
+
+
+menu {
+    display: flex;
+    gap: 10px;
+
+    margin-bottom: 0;
+}
+
+
+menu button {
+    background-color: #282f33;
+    border: none;
+    padding: 12px 25px;
+    cursor: pointer;
+    color: #f3e248;
+    font-size: 1rem;
+    border-top-left-radius: 10px; 
+    border-top-right-radius: 10px; 
+    transition: background-color 0.2s ease, color 0.2s ease;
+  
+}
+
+
+
+menu button.active {
+    background-color: #f3e248;
+    color: #273133
+}
